@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - Web</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-card">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">To-Do List</h1>
+            </div>
+
+            <!-- Input Section -->
+            <div class="input-section">
+                <button class="add-btn" id="addBtn">+</button>
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    placeholder="Add New" 
+                    class="todo-input"
+                >
+            </div>
+
+            <!-- Error Message -->
+            <div class="error-message" id="errorMessage"></div>
+
+            <!-- Todo List -->
+            <div class="todo-list" id="todoList">
+                <!-- Todo items akan ditambahkan di sini -->
+            </div>
+
+            <!-- Clear All Button -->
+            <div class="footer">
+                <button class="clear-all-btn" id="clearAllBtn">Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.ts"></script>
+</body>
+</html>
